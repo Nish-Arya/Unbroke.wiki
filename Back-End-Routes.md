@@ -1,6 +1,3 @@
-> ## **Back end routes**
----
-
 ### USERS
 >> - Get User: GET */api/users/:id*
 >>
