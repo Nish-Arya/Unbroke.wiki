@@ -1,6 +1,7 @@
 > ## **Back end routes**
 ---
 
+### USERS
 >> - Get User: GET */api/users/:id*
 >>
 >> - Login: PUT */api/session*
@@ -9,13 +10,19 @@
 >>
 >> - Logout: DELETE */api/session*
 >>
+
+### HOME PAGE
 >> - Home Page: GET */api/home*
 >>
+
+### GOALS
 >> - Get Goals: GET */api/goals*
 >>
 >> - Add Goal: POST */api/goals*
 >>
 >> - Delete Goal: DELETE */api/goals/:id*
+
+### STOCK PORTFOLIO
 >>
 >> - Get Stocks: GET */api/stocks
 >>
