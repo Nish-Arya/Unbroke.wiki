@@ -1,7 +1,7 @@
 > ## **Back end routes**
 ---
 
->> - Get User: GET */api/session*
+>> - Get User: GET */api/users/:id*
 >>
 >> - Login: PUT */api/session*
 >>
@@ -9,12 +9,21 @@
 >>
 >> - Logout: DELETE */api/session*
 >>
->> - List Posts: GET */api/posts*
+>> - Home Page: GET */api/home*
 >>
->> - Add Post: POST */api/posts*
+>> - Get Goals: GET */api/goals*
 >>
->> - Delete Post: DELETE */api/posts/id*
+>> - Add Goal: POST */api/goals*
 >>
->> - Get user: GET */api/users/:id*
+>> - Delete Goal: DELETE */api/goals/:id*
+>>
+>> - Get Stocks: GET */api/stocks
+>>
+>> - Add Stock: POST */api/stocks
+>>
+>> - Delete Stock: DELETE */api/stocks/:id*
+
+
+---
 
 ---
