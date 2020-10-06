@@ -11,7 +11,7 @@
 >> - *Expected completion day - Tuesday/Wednesday (Week1)*
 >>
 >> ### ***Home***
->> - As a user, I want to see what my expenses look like in a pie-chart format. I also want to know how much of my income I am spending.
+>> - As a user, I want to add my expenses, select their category, and see what my expenses in various categories look like in a pie-chart format. I also want to know how much of my income I am spending and saving.
 >> - *Expected completion day - Thursday/Friday (Week1)*
 >>
 >> ### ***Goals***
