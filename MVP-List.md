@@ -10,7 +10,7 @@
 >> - As a user, I want to able to quickly demo the un-broke app via accessing it with the demo user login option.
 >> - *Expected completion day - Tuesday/Wednesday (Week1)*
 >>
->> ### ***Home Page***
+>> ### ***Home***
 >> - As a user, I want to see what my expenses look like in a pie-chart format. I also want to know how much of my income I am spending.
 >> - *Expected completion day - Thursday/Friday (Week1)*
 >>
