@@ -1,3 +1,4 @@
+```
 {
   authentication: {
     1: {
@@ -40,4 +41,5 @@
     num_of_shares: 12,
    }
   }
-}
+}.
+```
