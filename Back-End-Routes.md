@@ -1,5 +1,5 @@
 ### USERS
->> - Get User: GET */api/users/:id*
+>> - Get User: GET */api/users/*
 >>
 >> - Login: POST */api/session*
 >>
