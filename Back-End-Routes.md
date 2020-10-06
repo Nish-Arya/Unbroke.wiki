@@ -1,7 +1,7 @@
 ### USERS
 >> - Get User: GET */api/users/:id*
 >>
->> - Login: PUT */api/session*
+>> - Login: POST */api/session*
 >>
 >> - Sign-up: POST */api/users*
 >>
