@@ -17,6 +17,8 @@
 >>
 >> - Add Goal: POST */api/goals*
 >>
+>> - Complete Goal: PATCH */api/goals/:id*
+>>
 >> - Delete Goal: DELETE */api/goals/:id*
 
 ### STOCK PORTFOLIO
